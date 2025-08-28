@@ -438,3 +438,69 @@
   height: 100%;
   object-fit: cover;
 }
+
+/* 재무 정보 */
+
+.financial-table {
+  padding: 120px 0 220px;
+}
+
+.financial-table .inner {
+  width: 1600px;
+  height: 700px;
+}
+
+.unit {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-color);
+  text-align: right;
+  margin-bottom: 10px;
+  margin-right: 10%;
+}
+
+table {
+  width: 1400px;
+  height: 550px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 18px;
+  line-height: 1.5;
+
+  align-items: center;
+  border-top: 3px solid #000;
+}
+
+.tbl th,
+.tbl td {
+  border: 1px solid #bdbdbd;
+  padding: 16px;
+}
+
+.tbl th[scope="col"] {
+  background-color: var(bg-color);
+  font-weight: 800;
+  text-align: center;
+}
+
+.tbl th[scope="row"] {
+  text-align: left;
+  padding: 22px 30px;
+}
+
+.tbl td {
+  text-align: center;
+  padding: 22px;
+}
+
+.tbl .highlight {
+  font-weight: 800;
+  color: #333;
+  background-color: #f7f7f7;
+}
+
+.tbl tfoot {
+  font-weight: 800;
+  background-color: #f7f7f7;
+  color: var(--point-color2);
+}
