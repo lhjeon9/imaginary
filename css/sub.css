@@ -26,6 +26,9 @@
 .notice .sub-visual {
   background: url(../img/sub-visual-notice.jpg);
 }
+.financial .sub-visual {
+  background: url(../img/sub-visual-financial.jpg);
+}
 
 .sub-visual h2 {
   /* fw900+fz60+c#fff */

@@ -45,7 +45,63 @@
     <hr />
 
     <!-- // s: main -->
-    <main id="main" class="sub-main"></main>
+    <main id="main" class="sub-main financial">
+      <section class="sub-visual">
+        <h2>financial</h2>
+      </section>
+
+      <!-- section.뭐하지>.inner>h3.sec-title -->
+      <section class="뭐하지">
+        <div class="inner">
+          <h3 class="sec-title">재무 정보</h3>
+
+          <!-- table>cap -->
+          <table>
+            <caption class="hidden">
+              재무 정보
+            </caption>
+
+            <!-- thead+tbody+tfoot -->
+            <thead>
+              <!-- tr>th[scope="col"]*4 -->
+              <tr>
+                <th scope="col">구분</th>
+                <th scope="col">2021년</th>
+                <th scope="col">2020년</th>
+                <th scope="col">2019년</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <!-- th[scope="row"]+tr*2>td*4 -->
+              <th scope="row"></th>
+              <tr>
+                <td>유동자산</td>
+                <td>5,977,496</td>
+                <td>6,104,907</td>
+                <td>5,255,222</td>
+              </tr>
+              <tr>
+                <td>비유동자산</td>
+                <td>4,512,793</td>
+                <td>3,873,997</td>
+                <td>4,457,815</td>
+              </tr>
+            </tbody>
+            
+            <tfoot>
+              <!-- tr>td*4 -->
+              <tr>
+                <td>자본총계</td>
+                <td>4,359,561</td>
+                <td>3,632,110</td>
+                <td>3,255,234</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+    </main>
     <hr />
     <!-- // e: sub-main -->
 
