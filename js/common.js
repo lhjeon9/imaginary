@@ -1,5 +1,10 @@
+// common.js: 공통 스크립트
+
 // btn-top 버튼 제어 스크립트
-window.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", function () {
+  // AOS 초기화
+  AOS.init();
+
   const btnTop = document.querySelector(".btn-top");
   if (!btnTop) return;
 
