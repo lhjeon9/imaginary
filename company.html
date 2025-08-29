@@ -4,9 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>company | imaginary</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/common.css" />
     <link rel="stylesheet" href="css/sub.css" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="js/common.js"></script>
   </head>
   <body>
@@ -54,9 +56,9 @@
       <!-- section.greeting>.inner -->
       <section class="greeting">
         <div class="inner">
-          <h3 class="sec-title">CEO 인사말</h3>
+          <h3 class="sec-title" data-aos="fade-down" >CEO 인사말</h3>
 
-          <div class="greeting-con">
+          <div class="greeting-con" data-aos="fade-down" data-aos-easing="linear" data-aos-delay="1000">
             <figure class="greeting-img">
               <img src="img/CEO-pic.jpg" alt="CEO 사진" />
             </figure>
@@ -90,7 +92,7 @@
       </section>
 
       <!-- section.map>h3+.map-wrap -->
-      <section class="map">
+      <section class="map" data-aos="zoom-out">
         <h3 class="sec-title">찾아오시는 길</h3>
         <div class="map-wrap">
           <iframe
